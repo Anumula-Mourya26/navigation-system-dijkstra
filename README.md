@@ -3,7 +3,6 @@
 A graph-based navigation application that calculates the shortest route between selected locations using **Dijkstra's Algorithm**.
 
 The project combines:
-
 - **C** for graph representation and shortest-path computation
 - **Adjacency lists** for storing the navigation graph
 - **Python** for extracting route data from the OSRM routing service
